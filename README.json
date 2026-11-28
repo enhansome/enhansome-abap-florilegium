@@ -268,13 +268,13 @@
                 "description": "Build UI5 Apps Purely in ABAP",
                 "homepage": "https://www.abap2UI5.org",
                 "id": 574401773,
-                "language": "ABAP",
+                "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:04:57Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-28T22:58:09Z",
+                "open_issues": 6,
                 "owner": "abap2UI5",
                 "repo": "abap2UI5",
-                "stars": 392,
+                "stars": 393,
                 "topics": [
                   "abap",
                   "abap2ui5",
@@ -562,7 +562,7 @@
                 "open_issues": 19,
                 "owner": "fabiopagoti",
                 "repo": "abap2yuml",
-                "stars": 26,
+                "stars": 25,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:22.628Z"
@@ -1383,7 +1383,7 @@
                 "open_issues": 5,
                 "owner": "cesar-sap",
                 "repo": "abap_fm_json",
-                "stars": 123,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:22.628Z"
@@ -1807,7 +1807,7 @@
                 "id": 205174165,
                 "language": "ABAP",
                 "license": "Apache-2.0",
-                "last_commit": "2020-10-22T09:07:47Z",
+                "last_commit": "2026-11-28T08:41:18Z",
                 "open_issues": 0,
                 "owner": "hhelibeb",
                 "repo": "geohash-abap",
@@ -2125,7 +2125,7 @@
                 "open_issues": 12,
                 "owner": "ABAP-Logger",
                 "repo": "ABAP-Logger",
-                "stars": 408,
+                "stars": 405,
                 "topics": [
                   "abap",
                   "logger",
@@ -2304,11 +2304,11 @@
                 "id": 21115149,
                 "language": "ABAP",
                 "license": "MIT",
-                "last_commit": "2026-11-27T21:12:23Z",
-                "open_issues": 99,
+                "last_commit": "2026-11-28T12:16:19Z",
+                "open_issues": 100,
                 "owner": "abapGit",
                 "repo": "abapGit",
-                "stars": 1989,
+                "stars": 1990,
                 "topics": [
                   "abap",
                   "abapgit",
@@ -2372,7 +2372,7 @@
                 "open_issues": 38,
                 "owner": "SAP",
                 "repo": "code-pal-for-abap",
-                "stars": 444,
+                "stars": 445,
                 "topics": [
                   "abap",
                   "abapgit",
@@ -2429,11 +2429,11 @@
                 "id": 48330698,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:48:06Z",
-                "open_issues": 408,
+                "last_commit": "2026-11-28T21:11:03Z",
+                "open_issues": 410,
                 "owner": "abaplint",
                 "repo": "abaplint",
-                "stars": 325,
+                "stars": 326,
                 "topics": [
                   "abap",
                   "abaplint",
@@ -2458,7 +2458,7 @@
                 "id": 149973615,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T14:06:28Z",
+                "last_commit": "2026-11-28T09:26:12Z",
                 "open_issues": 61,
                 "owner": "abaplint",
                 "repo": "vscode-abaplint",
@@ -2914,7 +2914,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T15:09:55Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "marcellourbani",
                 "repo": "vscode_abap_remote_fs",
                 "stars": 411,
@@ -4301,7 +4301,7 @@
                 "open_issues": 0,
                 "owner": "SAP-samples",
                 "repo": "abap-cheat-sheets",
-                "stars": 1863,
+                "stars": 1862,
                 "topics": [
                   "abap",
                   "abap-cds",
@@ -4334,7 +4334,7 @@
                 "open_issues": 3,
                 "owner": "moreus",
                 "repo": "ABAPDesignPattern",
-                "stars": 160,
+                "stars": 159,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:22.628Z"
@@ -4863,7 +4863,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:17.113Z",
+    "last_updated": "2026-11-28T22:58:23.470Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of the most popular ABAP-related repositories sorted by category and scope of use",
