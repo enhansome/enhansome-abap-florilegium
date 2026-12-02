@@ -31,7 +31,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 
 |                                                     project                                                    |                                description                                |          tags          |
 | :------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------: | :--------------------: |
-|         [abap2xlsx](https://github.com/abap2xlsx/abap2xlsx) ⭐ 890 \| 🐛 151 \| 🌐 ABAP \| 📅 2026-04-20        |           Generate your professional Excel spreadsheet from ABAP          |         `excel`        |
+|         [abap2xlsx](https://github.com/abap2xlsx/abap2xlsx) ⭐ 891 \| 🐛 151 \| 🌐 ABAP \| 📅 2026-04-20        |           Generate your professional Excel spreadsheet from ABAP          |         `excel`        |
 |         [zcl\_docx](https://github.com/AntonSikidin/zcl_docx) ⭐ 45 \| 🐛 8 \| 🌐 ABAP \| 📅 2024-01-26         |              Best way to create Microsoft Word docx from abap             |         `word`         |
 |            [zcl\_pdf](https://github.com/beraadim/zcl_pdf) ⭐ 48 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-10-17            | A pure stand alone ABAP class for creating PDFs in SAP on any ABAP system |          `pdf`         |
 |                 [xtt](https://github.com/bizhuka/xtt) ⭐ 40 \| 🐛 2 \| 🌐 ABAP \| 📅 2026-10-07                 |              ABAP template engine for Excel, Word, Html & Pdf             | `excel`, `word`, `pdf` |
@@ -47,7 +47,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 
 |                                                                  project                                                                 |                                       description                                      |       tags       |
 | :--------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------: | :--------------: |
-|                    [abap2UI5](https://github.com/oblomov-dev/abap2UI5) ⭐ 394 \| 🐛 5 \| 🌐 JavaScript \| 📅 2026-12-01                   |                          Development of UI5 Apps in pure ABAP                          |     `sapui5`     |
+|                    [abap2UI5](https://github.com/oblomov-dev/abap2UI5) ⭐ 394 \| 🐛 4 \| 🌐 JavaScript \| 📅 2026-12-02                   |                          Development of UI5 Apps in pure ABAP                          |     `sapui5`     |
 |                             [falv](https://github.com/fidley/falv) ⭐ 173 \| 🐛 4 \| 🌐 ABAP \| 📅 2026-02-13                             |                                  FALV - Fast ALV Grid                                  |       `alv`      |
 |                              [eui](https://github.com/bizhuka/eui) ⭐ 59 \| 🐛 1 \| 🌐 ABAP \| 📅 2026-09-26                              |                                     Easy UI in SAP                                     | `alv`, `screens` |
 |                   [sapui5-deployer](https://github.com/Yelcho/sapui5-deployer) ⭐ 35 \| 🐛 0 \| 🌐 ABAP \| 📅 2021-05-12                  |                       ABAP deployment of SAPUI5 apps from Github                       |     `sapui5`     |
@@ -64,7 +64,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 |                     [ABAP-Object-Visualizer](https://github.com/larshp/ABAP-Object-Visualizer) ⭐ 66 \| 🐛 3 \| 🌐 ABAP \| 📅 2021-03-01                     |                                      Visualize complex object hierarchies using debugger script                                      |   `viewer`  |
 |                       [Simple Data Explorer](https://github.com/ysichov/Simple-Data-Explorer) ⭐ 67 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-11-05                      |                                                         Simple Data Explorer                                                         |   `viewer`  |
 |                             [abap-markdown](https://github.com/koemaeda/abap-markdown) ⭐ 43 \| 🐛 0 \| 🌐 ABAP \| 📅 2019-04-24                             |                                                             ABAP Markdown                                                            |  `markdown` |
-|                                     [ztoad](https://github.com/marianfoo/ztoad) ⭐ 66 \| 🐛 2 \| 🌐 ABAP \| 📅 2026-11-01                                    |                                                         ABAP Open SQL Editor                                                         |   `viewer`  |
+|                                     [ztoad](https://github.com/marianfoo/ztoad) ⭐ 66 \| 🐛 2 \| 🌐 ABAP \| 📅 2026-12-01                                    |                                                         ABAP Open SQL Editor                                                         |   `viewer`  |
 |                                     [abap2yuml](https://github.com/fabiopagoti/abap2yuml) ⭐ 26 \| 🐛 19 \| 📅 2014-06-30                                    |                                          A great tool for converting ABAP code into yUML dsl                                         |    `uml`    |
 |                           [ABAP-to-PlantUML](https://github.com/nomssi/ABAP-to-PlantUML) ⭐ 54 \| 🐛 3 \| 🌐 ABAP \| 📅 2022-12-16                           |                                         Create UML Class and Sequence Diagrams from ABAP Code                                        |    `uml`    |
 |                              [ZUML\_DIAGRAM](https://github.com/coreline/ZUML_DIAGRAM) ⭐ 29 \| 🐛 0 \| 🌐 ABAP \| 📅 2022-03-31                             |                                             The UML Diagram tool for ABAP using PlantUML                                             |    `uml`    |
@@ -104,7 +104,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 |    [selection-criteria-as-class](https://github.com/Keller-Michael/selection-criteria-as-class) ⭐ 7 \| 🐛 0 \| 🌐 ABAP \| 📅 2023-02-20    |          handle selection criteria as global class to keep all criteria together          |       `screen`      |
 |                  [abap-tvarvc](https://github.com/raketenstart-abap/abap-tvarvc) ⭐ 10 \| 🐛 2 \| 🌐 ABAP \| 📅 2023-12-28                  |                                       TVARVC Helper                                       |       `tvarvc`      |
 |            [abap\_include\_assembler](https://github.com/sbcgua/abap_include_assembler) ⭐ 4 \| 🐛 2 \| 🌐 ABAP \| 📅 2026-03-10            |                A tool to statically include includes into the main program                |      `include`      |
-|                           [zeegor](https://github.com/vidyadharg/zeegor) ⭐ 8 \| 🐛 0 \| 🌐 ABAP \| 📅 2023-11-04                           |         Simple Batch Programming in ABAP call transaction and Batch session(SM35).        |       `batch`       |
+|                           [zeegor](https://github.com/vidyadharg/zeegor) ⭐ 8 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-12-01                           |         Simple Batch Programming in ABAP call transaction and Batch session(SM35).        |       `batch`       |
 |                       [AbapOOReports](https://github.com/oxgl/AbapOOReports) ⭐ 6 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-03-18                       |                               ABAP Object Oriented Reporting                              |        `oop`        |
 |                [ABAP-GlobalToLocal](https://github.com/SAP2Moose/ABAP-GlobalToLocal) ⭐ 2 \| 🐛 0 \| 🌐 ABAP \| 📅 2018-06-15               | APack global ABAP classes in a single report - Simplifies distribution of complex codings |        `pack`       |
 
@@ -114,7 +114,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 
 |                                                              project                                                              |                                          description                                          |     tags    |
 | :-------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------: | :---------: |
-|               [abap\_fm\_json](https://github.com/cesar-sap/abap_fm_json) ⭐ 123 \| 🐛 5 \| 🌐 ABAP \| 📅 2026-07-29               |                             JSON adapter for ABAP Function Modules                            |    `json`   |
+|               [abap\_fm\_json](https://github.com/cesar-sap/abap_fm_json) ⭐ 124 \| 🐛 5 \| 🌐 ABAP \| 📅 2026-07-29               |                             JSON adapter for ABAP Function Modules                            |    `json`   |
 |                 [JSON2ABAPType](https://github.com/fidley/JSON2ABAPType) ⭐ 80 \| 🐛 1 \| 🌐 ABAP \| 📅 2025-05-29                 |                       Creator of ABAP types on a base of JSON structure                       |    `json`   |
 |              [abap-file-formats](https://github.com/SAP/abap-file-formats) ⭐ 116 \| 🐛 39 \| 🌐 ABAP \| 📅 2026-11-26             |   File formats that define and specify the file representation for ABAP development objects   |    `json`   |
 |                         [ajson](https://github.com/sbcgua/ajson) ⭐ 76 \| 🐛 25 \| 🌐 ABAP \| 📅 2026-10-16                        |                          Yet another json parser serializer for ABAP                          |    `json`   |
@@ -180,7 +180,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 
 |                                                  project                                                 |                                                                                                      description                                                                                                     |     tags     |
 | :------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------: |
-|        [abapGit](https://github.com/abapGit/abapGit) ⭐ 1,993 \| 🐛 104 \| 🌐 ABAP \| 📅 2026-11-30       |                                                                                                  Git client for ABAP                                                                                                 |     `git`    |
+|        [abapGit](https://github.com/abapGit/abapGit) ⭐ 1,993 \| 🐛 104 \| 🌐 ABAP \| 📅 2026-12-02       |                                                                                                  Git client for ABAP                                                                                                 |     `git`    |
 | [abapTimeMachine](https://github.com/abapinho/abapTimeMachine) ⭐ 68 \| 🐛 19 \| 🌐 ABAP \| 📅 2023-07-31 | ABAP Time Machine provides a much needed way to look at past versions of code in a consistent way. It also provides a sort of git-blame for ABAP (shows the request and author that last modified each line of code) | `versioning` |
 
 <a name="sci" />
@@ -191,7 +191,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 | :--------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------: | :-------------: |
 |     [code-pal-for-abap](https://github.com/SAP/code-pal-for-abap) ⭐ 445 \| 🐛 40 \| 🌐 ABAP \| 📅 2026-09-21     | Highly configurable engine, fully integrated into the ABAP development framework ensuring Cloud’s built-in quality. |   `inspector`   |
 |      [abapOpenChecks](https://github.com/larshp/abapOpenChecks) ⭐ 339 \| 🐛 308 \| 🌐 ABAP \| 📅 2026-10-20      |                            Open source checks for SAP Code Inspector / ABAP Test Cockpit                            |   `inspector`   |
-|        [abaplint](https://github.com/abaplint/abaplint) ⭐ 326 \| 🐛 353 \| 🌐 TypeScript \| 📅 2026-11-30        |                                         Standalone static analysis for ABAP                                         |     `linter`    |
+|        [abaplint](https://github.com/abaplint/abaplint) ⭐ 326 \| 🐛 325 \| 🌐 TypeScript \| 📅 2026-12-02        |                                         Standalone static analysis for ABAP                                         |     `linter`    |
 |  [vscode-abaplint](https://github.com/abaplint/vscode-abaplint) ⭐ 35 \| 🐛 61 \| 🌐 TypeScript \| 📅 2026-11-30  |                                        Visual Studio Code abaplint extension                                        | `linter`, `vsc` |
 | [abaplint-sci-client](https://github.com/abaplint/abaplint-sci-client) ⭐ 43 \| 🐛 18 \| 🌐 ABAP \| 📅 2026-10-16 |                                    ABAP part for running abaplint on ABAP backend                                   |     `linter`    |
 |                [vscode-abap](https://github.com/larshp/vscode-abap) ⭐ 34 \| 🐛 9 \| 📅 2024-07-17                |                                   ABAP syntax highlighting for Visual Studio Code                                   |      `vsc`      |
@@ -224,7 +224,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 
 |                                                                project                                                               |                                          description                                         |       tags       |
 | :----------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------: | :--------------: |
-| [vscode\_abap\_remote\_fs](https://github.com/marcellourbani/vscode_abap_remote_fs) ⭐ 411 \| 🐛 17 \| 🌐 TypeScript \| 📅 2026-11-30 |                              Remote filesystem for ABAP systems                              |       `vsc`      |
+| [vscode\_abap\_remote\_fs](https://github.com/marcellourbani/vscode_abap_remote_fs) ⭐ 412 \| 🐛 18 \| 🌐 TypeScript \| 📅 2026-12-02 |                              Remote filesystem for ABAP systems                              |       `vsc`      |
 |            [ABAP-SDK-for-Azure](https://github.com/microsoft/ABAP-SDK-for-Azure) ⭐ 198 \| 🐛 7 \| 🌐 ABAP \| 📅 2026-07-14           |                 ABAP Libraries for SAP native Integration with Azure Services                |      `azure`     |
 |                    [abap2gapps](https://github.com/ivanfemia/abap2gapps) ⭐ 15 \| 🐛 0 \| 🌐 ABAP \| 📅 2018-08-30                    |                             ABAP API for Google Apps integration                             |     `google`     |
 |               [abap2gsheet](https://github.com/techedgegroup-sap/abap2gsheet) ⭐ 14 \| 🐛 2 \| 🌐 ABAP \| 📅 2020-01-15               |                      ABAP framework that abstract the Google Sheets API                      |     `google`     |
@@ -251,7 +251,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 |      [abap-tags-backend](https://github.com/stockbal/abap-tags-backend) ⭐ 10 \| 🐛 2 \| 🌐 ABAP \| 📅 2026-01-02      |                      ADT Backend for ABAP Tags Plugin                     |        `adt`        |
 | [ABAP-Project-Extensions](https://github.com/fidley/ABAP-Project-Extensions) ⭐ 12 \| 🐛 5 \| 🌐 Java \| 📅 2025-10-22 |                          ABAP-Project-Extensions                          |        `adt`        |
 |                                       [abapCI](https://github.com/andau/abapCI)                                       |                      Continuous Integration for ABAP                      |     `CI`, `adt`     |
-|            [abap-cleaner](https://github.com/SAP/abap-cleaner) ⭐ 702 \| 🐛 122 \| 🌐 Java \| 📅 2026-11-30            | ABAP cleaner applies 55+ cleanup rules to ABAP code at a single keystroke | `adt`, `clean-code` |
+|            [abap-cleaner](https://github.com/SAP/abap-cleaner) ⭐ 704 \| 🐛 123 \| 🌐 Java \| 📅 2026-12-02            | ABAP cleaner applies 55+ cleanup rules to ABAP code at a single keystroke | `adt`, `clean-code` |
 
 <a name="thr" />
 
@@ -312,7 +312,7 @@ A collection of the most popular and interesting ABAP-related repositories sorte
 |         [abap-platform-rap-opensap](https://github.com/SAP-samples/abap-platform-rap-opensap) ⭐ 611 \| 🐛 12 \| 📅 2026-06-03        |   Samples for the openSAP course "Building Apps with the ABAP RESTful Application Programming model (RAP)."  |   `abap RAP`  |
 |      [abap-platform-refscen-flight](https://github.com/SAP-samples/abap-platform-refscen-flight) ⭐ 356 \| 🐛 3 \| 📅 2026-10-07      |  SFlight is back! This is the Flight Reference Scenario for the ABAP RESTful Application Programming Model.  |   `abap RAP`  |
 | [abap-platform-rap-workshops](https://github.com/SAP-samples/abap-platform-rap-workshops) ⭐ 350 \| 🐛 15 \| 🌐 ABAP \| 📅 2026-11-23 | This repository contains materials for workshops about the ABAP RESTful Application Programming Model (RAP). |   `abap RAP`  |
-|           [abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets) ⭐ 1,863 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-11-26          |                    Explore ABAP syntax in a nutshell supported by executable demo examples                   | `cheat-sheet` |
+|           [abap-cheat-sheets](https://github.com/SAP-samples/abap-cheat-sheets) ⭐ 1,864 \| 🐛 0 \| 🌐 ABAP \| 📅 2026-11-26          |                    Explore ABAP syntax in a nutshell supported by executable demo examples                   | `cheat-sheet` |
 |              [ABAPDesignPattern](https://github.com/moreus/ABAPDesignPattern) ⭐ 160 \| 🐛 3 \| 🌐 ABAP \| 📅 2019-01-19              |                                          23 Design Patterns in ABAP                                          |     `oop`     |
 |                              [ABAP-OOP-Library](https://github.com/rvanmil/ABAP-OOP-Library) ⚠️ Archived                             |                                   ABAP Object-oriented programming Library                                   |     `oop`     |
 |             [abap\_oo\_patterns](https://github.com/SchwarzIT/abap_oo_patterns) ⭐ 102 \| 🐛 2 \| 🌐 ABAP \| 📅 2019-07-12            |                             Example implementation of OO design patterns in ABAP                             |     `oop`     |
@@ -359,4 +359,4 @@ List being updated: feel free to contribute!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
